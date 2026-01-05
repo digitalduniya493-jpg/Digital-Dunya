@@ -1,0 +1,8 @@
+{
+  "name": "MEDIAPLUS 786 NEWS",
+  "description": "A cutting-edge AI-powered news portal featuring real-time reporting, automated summaries, and voice-enabled news delivery.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
